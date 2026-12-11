@@ -48,7 +48,7 @@ I enjoy working across the entire stack from designing clean and intuitive inter
 ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=flat-square&logo=Flutter&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
  
-### 🗄️ Bases de Datos
+### 🗄️ DataBases
 ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white)
 ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat-square&logo=mongodb&logoColor=white)
@@ -64,7 +64,7 @@ I enjoy working across the entire stack from designing clean and intuitive inter
 ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=flat-square&logo=netlify&logoColor=#00C7B7)
 ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat-square&logo=docker&logoColor=white)
  
-### 🧰 Herramientas & Gestión
+### 🧰 Tools & Management
 ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=flat-square&logo=npm&logoColor=white)
 ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=flat-square&logo=nodemon&logoColor=%BBDEAD)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat-square&logo=git&logoColor=white)
@@ -77,9 +77,6 @@ I enjoy working across the entire stack from designing clean and intuitive inter
 
 <p>
   <img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=sebastian-alpizar&theme=midnight-purple&hide_border=false" />
-</p>
-<p>
-  <img alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sebastian-alpizar&theme=midnight-purple&hide_border=false&layout=compact" />
 </p>
  
 ---
