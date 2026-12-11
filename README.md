@@ -73,10 +73,13 @@ I enjoy working across the entire stack from designing clean and intuitive inter
 ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=flat-square&logo=Trello&logoColor=white)
 ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=flat-square&logo=gitlab&logoColor=white)
 
+
 # GitHub Stats
-![](https://github-readme-stats.vercel.app/api?username=sebastian-alpizar&theme=midnight-purple&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=sebastian-alpizar&theme=midnight-purple&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=sebastian-alpizar&theme=midnight-purple&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sebastian-alpizar&show_icons=true&theme=midnight-purple&hide_border=true)
+![GitHub Streak](https://streak-stats.demolab.com?user=sebastian-alpizar&theme=midnight-purple&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sebastian-alpizar&layout=compact&theme=midnight-purple&hide_border=true)
+
 
 ---
 [![](https://visitcount.itsvg.in/api?id=sebastian-alpizar&icon=0&color=0)](https://visitcount.itsvg.in)
