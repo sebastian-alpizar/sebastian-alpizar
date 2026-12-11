@@ -74,14 +74,7 @@ I enjoy working across the entire stack from designing clean and intuitive inter
 ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=flat-square&logo=gitlab&logoColor=white)
  
 # GitHub Stats
-<!--
-Si las stats siguen sin cargar (rate limit de la instancia pública), despliega tu propia
-instancia de github-readme-stats en Vercel y reemplaza "github-readme-stats.vercel.app"
-por tu dominio (ej. tu-proyecto.vercel.app).
--->
-<p>
-  <img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=sebastian-alpizar&show_icons=true&theme=midnight-purple&hide_border=false" />
-</p>
+
 <p>
   <img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=sebastian-alpizar&theme=midnight-purple&hide_border=false" />
 </p>
