@@ -83,7 +83,4 @@ I enjoy working across the entire stack from designing clean and intuitive inter
 </p>
  
 ---
-[![](https://visitcount.itsvg.in/api?id=sebastian-alpizar&icon=0&color=0)](https://visitcount.itsvg.in)
- 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
- 
+
